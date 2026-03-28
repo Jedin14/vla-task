@@ -1,0 +1,5 @@
+pybullet
+numpy
+opencv-python
+openai>=1.0
+Pillow
